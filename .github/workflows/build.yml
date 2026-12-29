@@ -10,9 +10,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
       - run: |
-          unzip -oq YESMIN.zip
-          cd YESMIN && gradle assembleDebug --no-daemon
+          unzip -oq JARVIS.zip
+          cd JARVIS && gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: JARVIS-apk
-          path: YESMIN/app/build/outputs/apk/debug/app-debug.apk
+          path: JARVIS/app/build/outputs/apk/debug/app-debug.apk
