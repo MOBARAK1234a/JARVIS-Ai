@@ -27,3 +27,7 @@ jobs:
           name: JARVIS-apk
           path: src/**/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_accessibility_desc">Allows JARVIS to read screen content and perform actions when accessibility is enabled.</string>
+</resources>
